@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Machine Learning - YOLOv8 Object Detection</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light-mode">
+  <!-- Dark Mode Toggle -->
+  <button id="themeToggle" class="theme-toggle">🌙</button>
+
+  <header>
+    <div class="container">
+      <h1>🎓 Machine Learning - YOLOv8 Object Detection</h1>
+      <p>Pembelajaran Komprehensif tentang Deep Learning dan Computer Vision</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#" class="nav-link active" data-section="home">Beranda</a></li>
+      <li><a href="#" class="nav-link" data-section="materi">Daftar Materi</a></li>
+      <li><a href="#" class="nav-link" data-section="about">Tentang</a></li>
+      <li><a href="#" class="nav-link" data-section="resources">Sumber Belajar</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <!-- Home -->
+    <section id="home" class="content-section active">
+      <div class="hero">
+        <h2>Selamat Datang!</h2>
+        <p>Website pembelajaran Machine Learning dengan fokus pada YOLOv8 (You Only Look Once) untuk deteksi objek real-time dan training model AI</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card"><h3>5</h3><p>Pertemuan Inti</p></div>
+        <div class="stat-card"><h3>YOLOv8</h3><p>Teknologi Terkini</p></div>
+        <div class="stat-card"><h3>100%</h3><p>Praktis</p></div>
+      </div>
+
+      <div class="detail-content">
+        <h3>Tentang Mata Kuliah</h3>
+        <p>Mata kuliah ini mengajarkan implementasi YOLOv8 untuk deteksi objek menggunakan dataset kustom, mulai dari instalasi hingga deployment.</p>
+        <h3>Capaian Pembelajaran</h3>
+        <ul>
+          <li>Memahami arsitektur YOLOv8</li>
+          <li>Membuat dan mengatur dataset dalam format YOLO</li>
+          <li>Melatih model dengan Ultralytics</li>
+          <li>Menilai dan mengekspor model untuk deployment</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Materi -->
+    <section id="materi" class="content-section">
+      <div class="detail-content">
+        <h2>📚 Daftar Materi Perkuliahan</h2>
+        <p>Klik pada setiap pertemuan untuk melihat detail materi pembelajaran</p>
+      </div>
+      <div class="pertemuan-grid" id="pertemuanGrid"></div>
+    </section>
+
+    <!-- Detail Pertemuan -->
+    <section id="detail" class="content-section">
+      <button class="back-btn" onclick="showSection('materi')">← Kembali ke Daftar Materi</button>
+      <div id="detailContent" class="detail-content"></div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="about" class="content-section">
+      <div class="detail-content">
+        <h2>Tentang Saya</h2>
+        <p>Halo! Saya adalah mahasiswa senior di Jurusan Teknik Informatika, Universitas Pamulang. Saya memiliki ketertarikan mendalam pada bidang <strong>Artificial Intelligence</strong> dan <strong>Computer Vision</strong>, khususnya dalam penerapan model deep learning untuk kebutuhan praktis seperti deteksi objek, pelacakan, dan segmentasi gambar.</p>
+        <p>Proyek ini dibuat sebagai bagian dari pembelajaran mandiri dan referensi materi kuliah Machine Learning, dengan fokus pada YOLOv8 karena performanya yang cepat, akurat, serta dukungan komunitas yang aktif dari Ultralytics.</p>
+        <p>Saya percaya bahwa pembelajaran AI harus dimulai dari dasar, dipahami secara konseptual, lalu diimplementasikan secara langsung. Semoga website ini bermanfaat bagi teman-teman yang sedang belajar!</p>
+      </div>
+    </section>
+
+    <!-- Sumber Belajar -->
+    <section id="resources" class="content-section">
+      <div class="detail-content">
+        <h2>📖 Sumber Belajar</h2>
+        <h3>Dokumentasi Resmi</h3>
+        <ul>
+          <li><a href="https://docs.ultralytics.com/" target="_blank">Ultralytics YOLOv8 Documentation</a></li>
+          <li><a href="https://pytorch.org/docs/stable/index.html" target="_blank">PyTorch Documentation</a></li>
+          <li><a href="https://opencv.org/documentation/" target="_blank">OpenCV Documentation</a></li>
+        </ul>
+        <h3>Repositori & Referensi</h3>
+        <ul>
+          <li><a href="https://github.com/ultralytics/ultralytics" target="_blank">Ultralytics YOLOv8 GitHub</a></li>
+          <li>Jocher, G. et al. (2023). <em>Ultralytics YOLOv8</em></li>
+          <li>Redmon, J., & Farhadi, A. (2018). <em>YOLOv3: An Incremental Improvement</em></li>
+        </ul>
+        <h3>Dataset</h3>
+        <ul>
+          <li><a href="https://cocodataset.org/" target="_blank">COCO Dataset</a></li>
+          <li><a href="https://www.kaggle.com/datasets" target="_blank">Kaggle Datasets</a></li>
+          <li><a href="https://roboflow.com/" target="_blank">Roboflow Universe</a></li>
+        </ul>
+        <div class="info-box">
+          <strong>💡 Tips:</strong> Gunakan <code>coco8.yaml</code> untuk uji coba cepat. Jalankan di Google Colab jika tidak punya GPU!
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Machine Learning - YOLOv8 Course. Dibuat oleh Mahasiswa Teknik Informatika, Universitas Pamulang.</p>
+      <p>Website Statis - Tanpa Database</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
